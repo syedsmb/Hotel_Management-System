@@ -1,0 +1,37 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rooms - Hotel</title>
+<link rel="stylesheet" href="{% static 'hotel/styles.css' %}">
+<meta name="csrf-token" content="{{ csrf_token }}">
+</head>
+<body class="rooms-page">
+<header>
+    <div class="header-container">
+        <div class="hotel-name">
+            🏨 <strong> Hotel Management</strong>
+        </div>
+        <nav class="nav-icons">
+            <a href="{% url 'welcome' %}">🏠 Home</a>
+            <a href="{% url 'rooms' %}">🛏️ Rooms</a>
+            <a href="{% url 'booking_summary' %}">📄Bookings</a>
+        </nav>
+    </div>
+</header>
+
+
+
+<main>
+    <h2 style="text-align:center;">Available Rooms</h2>
+    <div class="rooms-container" id="rooms"></div>
+</main>
+
+<footer>
+    <p>© 2025 Our Hotel. All Rights Reserved.</p>
+</footer>
+
+<script src="{% static 'hotel/script.js' %}"></script>
+</body>
+</html>

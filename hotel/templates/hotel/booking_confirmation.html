@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Booking Confirmation</title>
+<meta name="csrf-token" content="{{ csrf_token }}">
+<link rel="stylesheet" href="{% static 'hotel/styles.css' %}">
+</head>
+<body>
+    <h1>✅ Booking Confirmed</h1>
+    <p>Thank you for booking with us!</p>
+    <div>
+        <p><strong>Room Number:</strong> {{ room }}</p>
+        <p><strong>Guest Name:</strong> {{ guest }}</p>
+        <p><strong>Check-in:</strong> {{ check_in }}</p>
+        <p><strong>Check-out:</strong> {{ check_out }}</p>
+        <p><strong>Total Price:</strong> ₹{{ price }}</p>
+    </div>
+    <a href="{% url 'rooms' %}">Back to Rooms</a>
+
+
+</body>
+</html>
+
